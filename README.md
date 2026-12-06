@@ -49,7 +49,7 @@
 ---
 
 <p align="center">
-  <img src="https://streak-stats.vercel.app/?user=fvny&theme=dark&background=0d1117&border=0d1117&stroke=5989BA&ring=5989BA&fire=5989BA&currStreakNum=ffffff" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com/?user=fvny&theme=dark&background=0d1117&border=0d1117&stroke=5989BA&ring=5989BA&fire=5989BA&currStreakNum=ffffff" alt="GitHub Streak Stats" />
 </p>
 
 ---
